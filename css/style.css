@@ -70,7 +70,7 @@ main section{
 main {
     width: 100%;
     height: fit-content;
-    background-color: rgb(157, 240, 212);
+    /* background-color: rgb(157, 240, 212); */
     /* padding: 40px 102px 80px 102px; */
     /* line-height: 25px; */
 }
